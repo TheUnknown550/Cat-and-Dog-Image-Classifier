@@ -1,0 +1,5 @@
+tensorflow==2.10.1
+numpy==1.23.5
+matplotlib>=3.5
+pillow>=9.0
+ipykernel>=6.0

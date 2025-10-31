@@ -1,0 +1,55 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Test/coverage
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# TensorFlow / model artifacts
+checkpoints/
+saved_model/
+models/
+runs/
+*.h5
+*.ckpt*
+*.keras
+
+# Project dataset
+cats_and_dogs/
+cats_and_dogs.zip
+
+# Environment files
+.env
+.env.*
